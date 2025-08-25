@@ -1,0 +1,23 @@
+E:\VSStudioProjects\Project2\Project2\bin\Debug\Project2.exe.config
+E:\VSStudioProjects\Project2\Project2\bin\Debug\Project2.exe
+E:\VSStudioProjects\Project2\Project2\bin\Debug\Project2.pdb
+E:\VSStudioProjects\Project2\Project2\obj\Debug\Project2.csproj.AssemblyReference.cache
+E:\VSStudioProjects\Project2\Project2\obj\Debug\Project2.csproj.SuggestedBindingRedirects.cache
+E:\VSStudioProjects\Project2\Project2\obj\Debug\Project2.csproj.CoreCompileInputs.cache
+E:\VSStudioProjects\Project2\Project2\obj\Debug\Project2.exe
+E:\VSStudioProjects\Project2\Project2\obj\Debug\Project2.pdb
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\bin\Debug\Project2.exe.config
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\bin\Debug\Project2.exe
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\bin\Debug\Project2.pdb
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\obj\Debug\Project2.csproj.AssemblyReference.cache
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\obj\Debug\Project2.csproj.SuggestedBindingRedirects.cache
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\obj\Debug\Project2.csproj.CoreCompileInputs.cache
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\obj\Debug\Project2.exe
+E:\BC\Eerste jaar\Assignments\6-PRG 182\Group project 2\Project2\Project2\obj\Debug\Project2.pdb
+D:\BC\1st Year\Assignments\6-PRG 182\Group project 2\RTX4090_PRG182_Group_Project_2\Project2\bin\Debug\Project2.exe.config
+D:\BC\1st Year\Assignments\6-PRG 182\Group project 2\RTX4090_PRG182_Group_Project_2\Project2\bin\Debug\Project2.exe
+D:\BC\1st Year\Assignments\6-PRG 182\Group project 2\RTX4090_PRG182_Group_Project_2\Project2\bin\Debug\Project2.pdb
+D:\BC\1st Year\Assignments\6-PRG 182\Group project 2\RTX4090_PRG182_Group_Project_2\Project2\obj\Debug\Project2.csproj.AssemblyReference.cache
+D:\BC\1st Year\Assignments\6-PRG 182\Group project 2\RTX4090_PRG182_Group_Project_2\Project2\obj\Debug\Project2.csproj.CoreCompileInputs.cache
+D:\BC\1st Year\Assignments\6-PRG 182\Group project 2\RTX4090_PRG182_Group_Project_2\Project2\obj\Debug\Project2.exe
+D:\BC\1st Year\Assignments\6-PRG 182\Group project 2\RTX4090_PRG182_Group_Project_2\Project2\obj\Debug\Project2.pdb
